@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Book Store | Books</title>
+    <link rel="stylesheet" href="homePage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.css" integrity="sha512-xWIcG98IArXxegzS8Vo9iYMKuPgbXOG8O1mlHrj4MmNFxsBDltGxHJGg4JK80MVEmLRpdbWtphhm+S6Wx9o73g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <!--navbar-->
+    <header>
+        <nav class="navbar">
+            <div class="log">📚 E-Book Store</div>
+            <ul class="nav-links">
+                <li><a href="homePage.html">Home</a></li>
+                <li><a href="books.html" class="active">Books</a></li>
+                <li><a href="About.html>">About</a></li>
+                <li><a href="Blogs.html">Blogs</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="cart.html" class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+                <!--<a href="login.html" class="btn login-btn">Login</a>!-->
+                <a href="signup.html" class="btn signup-btn"><i class="fa-solid fa-user"></i> User</a>
+            </div>
+            <div class="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+
+<!--Page Header-->
+<section class="page-header">
+    <h1>Explore Our collection</h1>
+    <p>Browse through thousand of books and discover your next favourite read.</p>
+</section>
+
+
+<!--Search  + Filter-->
+
+
+<section class="book-filter">
+    <input type="text" id="searchInput" placeholder="Search books, authors..." onkeyup="searchBook()">
+    <select id="categoryFilter" onchange="filterCategory()">
+        <option value="all">All Categories</option>
+        <option value="Fiction">Fiction</option>
+        <option value="Non-Fiction">Non-Fiction</option>
+        <option value="Science">Science</option>
+        <option value="Romance">Romance</option>
+        <option value="Self-Help">Self-Help</option>
+        <option value="Biographies">Biographies</option>
+    </select>
+</section>
+
+
+<!--Books Grid-->
+<section class="featured">
+    <h2>📚 Available Books</h2>
+    <div class="book-container" id="bookList">
+
+        <div class="book-card" data-category="Fiction">
+            <img src="Images/gatspy.jpg" alt="The Great Gatsby">
+            <h3>The Great Gatsby</h3>
+            <p>by F. Scott Fitzgerald</p>
+            <span>RS 880.59</span>
+            <button onclick="addToCart('The Great Gatsby', 880.59)">Add to Cart</button>
+        </div>
+
+        <div class="book-card" data-category="Fiction">
+            <img src="Images/harrypotter.jpg" alt="Harry Potter">
+            <h3>Harry Potter</h3>
+            <p>by J.K. Rowling</p>
+            <span>RS 399</span>
+            <button onclick="addToCart('Harry Potter', 399)">Add to Cart</button>
+        </div>
+
+        <div class="book-card" data-category="Non-Fiction">
+            <img src="Images/non-fiction.jpg" alt="non-fiction">
+            <h3>The History Of India</h3>
+            <p>Mountstuart Elphinstone</p>
+            <span>Rs 750.85</span>
+            <button onclick="addToCart('The History Of India')">Add to Cart</button>
+        </div>
+        <div class="book-card" data-category="Science">
+            <img src="Images/time-travel.jpg" alt="Time Travel">
+            <h3>Time Travel</h3>
+            <p>by H.G. Wells</p>
+            <span>RS 1,091</span>
+            <button onclick="addToCart('Time Travel', 1091)">Add to Cart</button>
+        </div>
+
+        <div class="book-card" data-category="Technology">
+            <img src="Images/darkweb.jpg" alt="Dark Web" height="305px">
+            <h3>Dark Web</h3>
+            <p>by Nick Bilton</p>
+            <span>Rs 680.50</span>
+            <button onclick="addToCart('Dark Web', 680.50)">Add to Cart</button>
+        </div>
+
+        <div class="book-card" data-category="Technology">
+            <img src="Images/Artificial.jpg" alt="Artificial">
+            <h3>Artificial Intelligence</h3>
+            <p>C.Aggrawal</p>
+            <span>Rs 450</span>
+            <button onclick="addToCart('Artificial Intelligence')">Add to Cart</button>
+        </div>
+
+       <div class="book-card" data-category="Romance">
+        <img src="Images/first-crush.jpg" alt="first-crush-last love">
+        <h3>First Cursh Last Love</h3>
+        <p>Elizabeth Mckenna</p>
+        <span>Rs 294</span>
+        <button onclick="addToCart('First Crush Last Love', 280)">Add to Cart</button>
+       </div>
+
+       <div class="book-card" data-category="Self-Help">
+        <img src="Images/self-help.jpg" alt="Self-Help">
+        <h3>Self Help</h3>
+        <p>James Clear</p>
+        <span>Rs 149</span>
+        <button onclick="addToCart('Self Help')">Add to Cart</button>
+       </div>
+
+       <div class="book-card" data-category="Biographies">
+        <img src="Images/martin.jpg" alt="martin-luthar">
+        <h3>Martin Luthar</h3>
+        <P>by Martin Luthar</P>
+        <span>Rs 350</span>
+        <button onclick="addToCart('Martin Luthar')">Add to Cart</button>
+       </div>
+       <div class="book-card" data-category="Biographies">
+        <img src="Images/Abhrahm.jpg" alt="Abraham-linkon">
+        <h3>Abraham Lincoln</h3>
+        <p>by Anthony Moss</p>
+        <span>Rs 250</span>
+        <button onclick="addToCart('Abraham Lincoln')">Add to Cart</button>
+       </div>
+    </div>
+</section>
+
+
+<!--Footer-->
+<footer>
+<div class="footer-container">
+    <div class="footer-section">
+        <h3>E-Book Store</h3>
+        <p>Your ultimate online bookstore for all genres. Read more, learn! </p>
+    </div>
+    <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+        </ul>
+    </div>
+    <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>Email: anshukhg0303@gmail.com</p>
+        <p>Phone: +91 7482900468</p>
+        <div class="social-icons">
+             <a href="https://www.facebook.com/sanskaari.baalak00"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/sanskaari.baalak00/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/anshuman-singh-8baba8297/"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </div>
+</div>
+<p class="footer-bottom">&copy; 2025 E-Book Store. All rights reserved.</p>
+</footer>
+</body>
+</html>

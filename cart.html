@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Book Store | Cart</title>
+    <link rel="stylesheet" href="homePage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <!--Nabbar-->
+   <header>
+    <nav class="navbar">
+        <div class="log">📚 E-Book Store</div>
+        <ul class="nav-links">
+            <li><a href="homePage.html" class="active">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="About.html">About </a></li>
+            <li><a href="Blogs.html">Blogs</a></li>
+            </ul>
+
+            <!--Right side:  Cart + Auth Buttons-->
+            <div class="nav-right">
+            <a href="cart.html" class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <!--<a href="login.html" class="btn login-btn">Login</a> !-->
+            <a href="signup.html" class="btn signup-btn"><i class="fa-solid fa-user"></i> User</a>
+            </div>
+        <div class="menu-toggle">☰</div>
+    </nav>
+    </header>
+    
+
+    <!-- cart section-->
+    <section class="cart-section">
+        <h1>🛒 Your Shopping Cart</h1>
+
+        <!--cart-->
+        <div class="cart-card">
+            <img src="Images/harrypotter.jpg" alt="Book 1">
+            <div class="cart-info">
+                <h3>Harry Potter</h3>
+                <p>by J.K Rowling</p>
+                <div class="cart-controls">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                    <span class="price">Rs 399</span>
+                </div>
+                <button class="remove-btn">❌ Remove</button>
+            </div>
+        </div>
+
+        <div class="cart-card">
+            <img src="Images/first-crush.jpg" alt="first-crush">
+            <div class="cart-info">
+                <h3>First Crush Last Love</h3>
+                <p>by Elizabeth Mckenna</p>
+                <div class="cart-controls">
+                    <button>-</button>
+                    <span>2</span>
+                    <button>+</button>
+                    <span class="price">Rs 294</span>
+                </div>
+                <button class="remove-btn">❌ Remove</button>
+            </div>
+        </div>
+
+        <!--Cart Sumarty-->
+
+        <div class="cart-summary">
+            <h2>Order Summary</h2>
+            <p>Subtotal:Rs 693</p>
+            <p>Shipping: Free</p>
+            <h3>Total:Rs 693</h3>
+            <button class="checkout-btn">Proceed to checkout</button>
+        </div>
+    </section>
+
+    <!--footer-section-->
+    <footer>
+        <p class="footer-bottom">&copy; 2025 E-Book Store. All rights reserved.</p>
+    </footer>
+</body>
+</html>

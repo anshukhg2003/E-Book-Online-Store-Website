@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Book Store | Home</title>
+    <link rel="stylesheet" href="homePage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.css" integrity="sha512-xWIcG98IArXxegzS8Vo9iYMKuPgbXOG8O1mlHrj4MmNFxsBDltGxHJGg4JK80MVEmLRpdbWtphhm+S6Wx9o73g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!--Navbar-->
+    <header>
+    <nav class="navbar">
+        <div class="log">📚 E-Book Store</div>
+        <ul class="nav-links">
+            <li><a href="homePage.html" class="active">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="About.html">About </a></li>
+            <li><a href="Blogs.html">Blogs</a></li>
+            </ul>
+            <!--Right side:  Cart + Auth Buttons-->
+            <div class="nav-right">
+            <a href="cart.html" class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+            <!--<a href="login.html" class="btn login-btn">Login</a>-->
+            <a href="signup.html" class="btn signup-btn"><i class="fa-solid fa-user"></i> User</a>
+            </div>
+        <div class="menu-toggle">☰</div>
+    </nav>
+    </header>
+
+    <!--Hero section-->
+    <section class="hero">
+     <div class="hero-overlay">
+      <div class="hero-content">
+            <h1>Discover Your Next Favourite Book</h1>
+            <p>Thousands of e-books at your fingertips, anytime, anywhere.</p>
+
+            <!--Search bar-->
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search for books, authors....">
+                <button onclick="searchBook()">Search</button>
+            </div>
+
+            <a href="books.html" class="main-btn">Browse Books</a>
+    </div>
+    </div>
+    </section>
+
+    <!--Book categories-->
+
+    <section class="categories">
+    <h2>📚 Browse by Category</h2>
+    <div class="category-container">
+        <div class="category-card">Fiction</div>
+        <div class="category-card">Non-Fiction</div>
+        <div class="category-card">Science</div>
+        <div class="category-card">Romance</div>
+        <div class="category-card">Self-Help</div>
+        <div class="category-card">Biographies</div>
+    </div>
+    </section>
+
+    <!--Featured Books-->
+    <section class="featured">
+        <h2>🔥 Featured Books</h2>
+        <div class="book-container">
+            <div class="book-card">
+                <img src="Images/gatspy.jpg" alt="The Great Gatsby">
+                <h3>The Great Gatsby</h3>
+                <p>by F. Scott Fitzgerald</p>
+                <span>Rs 880.59</span>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="book-card">
+               <img src="Images/harrypotter.jpg" alt="Harry potter">
+               <h3>Harry Potter</h3>
+               <p>by J.K. Rowling</p>
+               <span>Rs 399</span>
+               <button>Add to Cart</button>
+            </div>
+
+            <div class="book-card">
+                <img src="Images/time-travel.jpg"/>
+                <h3>Time Travel</h3>
+                <p>by H.G. Wells's</p>
+                <span>Rs 1,091</span>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="book-card">
+             <img src="Images/darkweb.jpg" alt="Dark web" height="395px"/>
+             <h3>Dark Web</h3>
+             <p>by Nick Bilton</p>
+             <span>Rs 680.50</span>
+             <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!--About Section-->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="Images/about-image.jpg" alt="e-books">
+            </div>
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>Welcome to E-Book Store! Your one-stop destination for a wide range of e-books across different genres. We aim to make reading easy and accessible for everyone.</p>
+                <p>Discover new authors, enjoy bestsellers, and explore our curated collections. Whether you love Fiction, Self-Help, Romance , or Technology, we have something for you!</p>
+                <a href="books.html" class="btn main-btn">Explore Books</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Blogs Section-->
+    <section id="blogs" class="blogs">
+        <h2>📖 Latest Blogs</h2>
+        <div class="blog-container">
+            <div class="blog-card">
+                <img src="Images/blog-card1.png" alt="top boks 2025">
+                <div class="blog-content">
+                    <h3>Top 10 Must-Read Books in 2025</h3>
+                    <p>Discover the most trending books this year and what makes them must-reads for book lovers...</p>
+                    <a href="Blogs.html">Read More</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="Images/blog-card2.webp" alt="Benifits of Reading">
+                <div class="blog-content">
+                    <h3>How Reading Improves Your Mind</h3>
+                    <p>Explore the benifits of daily reading and how it can enhance focus, creativity, and knowledge...</p>
+                    <a href="Blogs.html">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Footer-section-->
+    <footer>
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>E-Book Store</h3>
+            <p>Your ultimate online bookstore for all genres. Read more, learn !</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Link</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Blogs.html">Blogs</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p>Email: anshukhg0303@gmail.com</p>
+            <p>Phone: +91 7482900468</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/sanskaari.baalak00"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/sanskaari.baalak00/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/anshuman-singh-8baba8297/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 E-Book Store. All rights reserved.</p>
+    </footer>
+     <script src="app.js" defer></script>
+</body>
+</html>
+
+
+
